@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Clean",
+  "description": "Ứng dụng dọn ảnh mờ, ảnh tương tự và ảnh trùng lặp thông minh tích hợp AI Gemini cùng thùng rác khôi phục trong 30 ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

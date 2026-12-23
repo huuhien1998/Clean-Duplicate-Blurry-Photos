@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Lumina Clean</string>
+    <string name="nav_scan">Quét ảnh</string>
+    <string name="nav_cleanup">Dọn dẹp</string>
+    <string name="nav_trash">Thùng rác</string>
+    <string name="hero_subtitle">Phân tích đa luồng kết hợp AI nhận diện mờ &amp; nhắm mắt</string>
+    <string name="action_add_folder">Chọn thư mục ảnh</string>
+    <string name="action_pick_photos">Quét nhanh ảnh lẻ</string>
+    <string name="action_scan_now">Quét ngay</string>
+    <string name="action_rescan">Quét lại</string>
+    <string name="action_ai_analyze">Phân tích AI</string>
+    <string name="action_ai_analyze_all">AI chấm điểm tất cả</string>
+    <string name="action_move_to_trash">Chuyển vào thùng rác</string>
+    <string name="action_restore">Khôi phục</string>
+    <string name="action_delete_forever">Xóa vĩnh viễn</string>
+    <string name="action_empty_trash">Dọn sạch thùng rác</string>
+    <string name="category_duplicates">Ảnh trùng lặp</string>
+    <string name="category_similar">Ảnh tương tự</string>
+    <string name="category_blurry">Ảnh mờ</string>
+    <string name="badge_best_shot">Ảnh đẹp nhất</string>
+    <string name="badge_blurry">Bị mờ</string>
+    <string name="badge_eyes_closed">Nhắm mắt</string>
+    <string name="trash_policy_banner">Ảnh đã xóa được bảo vệ an toàn trong 30 ngày và tự động xóa vĩnh viễn khi hết hạn.</string>
+    <string name="cd_app_logo">Biểu tượng ứng dụng Lumina Clean</string>
+    <string name="cd_empty_gallery">Minh họa thư viện ảnh gọn gàng</string>
+    <string name="cd_settings">Cài đặt độ nhạy quét</string>
+    <string name="cd_close_preview">Đóng xem trước ảnh</string>
+</resources>
